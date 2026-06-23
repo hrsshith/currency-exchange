@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CurrencyFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>💱 CurrencyFlow Pro</h1>
+
+<input type="number" id="amount" value="1">
+
+<select id="from"></select>
+
+<button onclick="swapCurrencies()">⇄ Swap</button>
+
+<select id="to"></select>
+
+<button onclick="convert()">Convert</button>
+
+<h2 id="result"></h2>
+
+<h3>Recent Conversions</h3>
+<ul id="history"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
